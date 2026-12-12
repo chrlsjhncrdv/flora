@@ -61,7 +61,7 @@ Cerio, C. T. (2020). Albularyo Folk Healing: Cultural Beliefs on Healthcare Mana
 
 **Lubi-Lubi Crew**
 
-- Charls John C. Cordova: developer and UI/UX designer
+- Charls John Clavo Cordova: developer and UI/UX designer
 - Jose Greg Dojello Picaso: research paper
 - Earl Francis Puerta Salvo: data lead
 - Melchizedek Palmes Zamudio: documentation lead
